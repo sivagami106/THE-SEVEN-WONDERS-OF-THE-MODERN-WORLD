@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seven Wonders of the World</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Segoe UI, Arial, sans-serif;
+  background:linear-gradient(#cfe9ff,#eef7ff);
+  color:#222;
+}
+
+header{
+  text-align:center;
+  padding:40px 15px;
+  background:linear-gradient(90deg,#87ceeb,#b0e0ff);
+  color:#00334d;
+}
+
+.slide{
+  display:flex;
+  gap:22px;
+  margin:30px;
+  padding:25px;
+  background:#ffe6f0;
+  border-radius:18px;
+  align-items:center;
+  box-shadow:0 12px 25px rgba(0,0,0,0.15);
+  border:3px solid transparent;
+  background-clip:padding-box;
+  position:relative;
+  opacity:0;
+  transform:translateY(50px);
+  transition:1s ease;
+}
+
+.slide::before{
+  content:"";
+  position:absolute;
+  inset:-3px;
+  z-index:-1;
+  border-radius:18px;
+  background:linear-gradient(90deg,#ff9a9e,#fad0c4,#fbc2eb);
+  animation:borderMove 6s linear infinite;
+}
+
+@keyframes borderMove{
+  0%{filter:hue-rotate(0deg);}
+  100%{filter:hue-rotate(360deg);}
+}
+
+.slide.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+.text{
+  flex:1;
+}
+
+.text h2{
+  margin-top:0;
+  color:#002b5c;
+}
+
+.text ul{
+  padding-left:20px;
+}
+
+.text ul li{
+  margin-bottom:8px;
+}
+
+.location{
+  margin-top:10px;
+  font-size:14px;
+  color:#333;
+}
+
+.image{
+  flex:1;
+  text-align:center;
+}
+
+.image img{
+  width:100%;
+  max-width:380px;
+  border-radius:14px;
+  transition:0.6s ease;
+}
+
+.image img:hover{
+  transform:scale(1.05);
+  filter:brightness(1.15);
+}
+
+@media(max-width:768px){
+  .slide{
+    flex-direction:column;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>The Seven Wonders of the Modern World</h1>
+  <p>Marvels Built by Human Civilization</p>
+</header>
+
+<!-- 1 -->
+<div class="slide">
+  <div class="text">
+    <h2>1. Great Wall of China</h2>
+    <ul>
+      <li><b>World’s longest defensive wall</b></li>
+      <li><b>Built to protect ancient China</b></li>
+      <li><b>Historic military structure</b></li>
+      <li><b>Symbol of Chinese strength</b></li>
+    </ul>
+    <div class="location">Location: Northern China, Asia</div>
+  </div>
+  <div class="image">
+    <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d">
+  </div>
+</div>
+
+<!-- 2 -->
+<div class="slide">
+  <div class="text">
+    <h2>2. Petra</h2>
+    <ul>
+      <li><b>City carved into rock</b></li>
+      <li><b>Ancient Nabataean capital</b></li>
+      <li><b>Hidden desert city</b></li>
+      <li><b>Unique stone architecture</b></li>
+    </ul>
+    <div class="location">Location: Jordan, Asia</div>
+  </div>
+  <div class="image">
+    <img src="https://images.unsplash.com/photo-1549880338-65ddcdfd017b">
+  </div>
+</div>
+
+<!-- 3 -->
+<div class="slide">
+  <div class="text">
+    <h2>3. Christ the Redeemer</h2>
+    <ul>
+      <li><b>Famous Jesus statue</b></li>
+      <li><b>Symbol of peace</b></li>
+      <li><b>Overlooks Rio city</b></li>
+      <li><b>Modern world icon</b></li>
+    </ul>
+    <div class="location">Location: Brazil, South America</div>
+  </div>
+  <div class="image">
+    <img src="https://images.unsplash.com/photo-1544986581-efac024faf62">
+  </div>
+</div>
+
+<!-- 4 -->
+<div class="slide">
+  <div class="text">
+    <h2>4. Machu Picchu</h2>
+    <ul>
+      <li><b>Ancient Inca city</b></li>
+      <li><b>Mountain-top settlement</b></li>
+      <li><b>Stone engineering marvel</b></li>
+      <li><b>Mysterious civilization</b></li>
+    </ul>
+    <div class="location">Location: Peru, South America</div>
+  </div>
+  <div class="image">
+    <img src="https://images.unsplash.com/photo-1526392060635-9d6019884377">
+  </div>
+</div>
+
+<!-- 5 (FINAL PERFECT FIX) -->
+<div class="slide">
+  <div class="text">
+    <h2>5. Chichén Itzá</h2>
+    <ul>
+      <li><b>Ancient Mayan civilization site</b></li>
+      <li><b>Famous pyramid – El Castillo</b></li>
+      <li><b>Astronomy & calendar based design</b></li>
+      <li><b>UNESCO World Heritage Site</b></li>
+    </ul>
+    <div class="location">Location: Mexico, North America</div>
+  </div>
+  <div class="image">
+   <img src="https://s1.it.atcdn.net/wp-content/uploads/2014/09/Chichen-Itza-1-of-32.jpg">
+  </div>
+</div>
+
+
+<!-- 6 -->
+<div class="slide">
+  <div class="text">
+    <h2>6. Roman Colosseum</h2>
+    <ul>
+      <li><b>Ancient Roman amphitheatre</b></li>
+      <li><b>Gladiator combat venue</b></li>
+      <li><b>Engineering excellence</b></li>
+      <li><b>Historic landmark</b></li>
+    </ul>
+    <div class="location">Location: Italy, Europe</div>
+  </div>
+  <div class="image">
+    <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5">
+  </div>
+</div>
+
+<!-- 7 -->
+<div class="slide">
+  <div class="text">
+    <h2>7. Taj Mahal</h2>
+    <ul>
+      <li><b>Symbol of eternal love</b></li>
+      <li><b>White marble monument</b></li>
+      <li><b>Mughal architecture</b></li>
+      <li><b>UNESCO heritage site</b></li>
+    </ul>
+    <div class="location">Location: India, Asia</div>
+  </div>
+  <div class="image">
+    <img src="https://images.unsplash.com/photo-1548013146-72479768bada">
+  </div>
+</div>
+
+<script>
+const slides=document.querySelectorAll(".slide");
+window.addEventListener("scroll",()=>{
+  slides.forEach(s=>{
+    if(s.getBoundingClientRect().top < window.innerHeight-100){
+      s.classList.add("show");
+    }
+  });
+});
+</script>
+
+</body>
+</html>
